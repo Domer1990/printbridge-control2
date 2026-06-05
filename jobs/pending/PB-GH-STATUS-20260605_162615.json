@@ -1,8 +1,0 @@
-{
-  "id": "PB-GH-STATUS-20260605_162615",
-  "host": "aqaq-m",
-  "mode": "RO",
-  "type": "status_ro",
-  "created_at": "2026-06-05T16:26:15+02:00",
-  "note": "safe built-in status task; no shell from repo"
-}
