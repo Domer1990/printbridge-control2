@@ -1,0 +1,200 @@
+=== pb-github-agent-stage1-safe REPORT ===
+time=2026-06-05 16:27:39 
+host=aqaq-m
+configured_host=aqaq-m
+repo=Domer1990/printbridge-control2
+branch=main
+task_id=PB-GH-STATUS-20260605_162615
+task_type=status_ro
+mode=RO
+
+--- identity ---
+$ date  rc=0 dur=0.00s
+pią, 5 cze 2026, 16:27:39 CEST
+$ hostname  rc=0 dur=0.00s
+aqaq-m
+$ whoami  rc=0 dur=0.00s
+aqaq
+$ uname -a  rc=0 dur=0.00s
+Linux aqaq-m 5.15.0-179-generic #189-Ubuntu SMP Tue May 5 18:20:56 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+
+--- user services is-active ---
+$ systemctl --user is-active pb-gmail-op-agent.service printbridge-clean-7140.service printbridge-gmail-worker.service pb-drive-agent.service printbridge-unified-panel-7040.service panel-18806.service printbridge-telegram-worker.service printbridge-o2-clean.service printbridge-selfhealth.service printbridge-guard-panel.service  rc=0 dur=0.01s
+active
+active
+active
+active
+active
+active
+active
+active
+active
+active
+
+--- selected service status heads ---
+### pb-gmail-op-agent.service rc=0 dur=0.02s
+● pb-gmail-op-agent.service - PrintBridge Gmail OP Agent fallback
+     Loaded: loaded (/home/aqaq/.config/systemd/user/pb-gmail-op-agent.service; enabled; vendor preset: enabled)
+     Active: active (running) since Fri 2026-06-05 15:12:39 CEST; 1h 15min ago
+   Main PID: 132579 (python3)
+      Tasks: 1 (limit: 38230)
+     Memory: 9.9M
+        CPU: 583ms
+     CGroup: /user.slice/user-1000.slice/user@1000.service/app.slice/pb-gmail-op-agent.service
+             └─132579 /usr/bin/python3 /geminipanel/op_agent_work/gmail_op_agent/gmail_op_agent.py
+
+cze 05 15:58:10 aqaq-m python3[132579]: 2026-06-05 15:58:10 found op mails uids=[]
+cze 05 16:01:11 aqaq-m python3[132579]: 2026-06-05 16:01:11 found op mails uids=[]
+cze 05 16:04:12 aqaq-m python3[132579]: 2026-06-05 16:04:12 found op mails uids=[]
+cze 05 16:07:13 aqaq-m python3[132579]: 2026-06-05 16:07:13 found op mails uids=[]
+cze 05 16:10:14 aqaq-m python3[132579]: 2026-06-05 16:10:14 found op mails uids=[]
+cze 05 16:13:15 aqaq-m python3[132579]: 2026-06-05 16:13:15 found op mails uids=[]
+cze 05 16:16:16 aqaq-m python3[132579]: 2026-06-05 16:16:16 found op mails uids=[]
+cze 05 16:19:17 aqaq-m python3[132579]: 2026-06-05 16:19:17 found op mails uids=[]
+### printbridge-clean-7140.service rc=0 dur=0.02s
+● printbridge-clean-7140.service - PrintBridge Clean 7140 safe parallel panel
+     Loaded: loaded (/home/aqaq/.config/systemd/user/printbridge-clean-7140.service; enabled; vendor preset: enabled)
+     Active: active (running) since Thu 2026-06-04 17:26:45 CEST; 23h ago
+   Main PID: 72029 (python3)
+      Tasks: 1 (limit: 38230)
+     Memory: 10.4M
+        CPU: 19.072s
+     CGroup: /user.slice/user-1000.slice/user@1000.service/app.slice/printbridge-clean-7140.service
+             └─72029 /usr/bin/python3 /paneldata/printbridge_clean_7140/app.py
+
+cze 04 17:26:45 aqaq-m systemd[1183]: Started PrintBridge Clean 7140 safe parallel panel.
+cze 04 17:26:45 aqaq-m python3[72029]: PrintBridge Clean 7140 on 0.0.0.0:7140
+### printbridge-gmail-worker.service rc=0 dur=0.02s
+● printbridge-gmail-worker.service - PrintBridge Gmail Print Worker
+     Loaded: loaded (/home/aqaq/.config/systemd/user/printbridge-gmail-worker.service; enabled; vendor preset: enabled)
+     Active: active (running) since Fri 2026-06-05 10:05:30 CEST; 6h ago
+   Main PID: 118044 (python3)
+      Tasks: 1 (limit: 38230)
+     Memory: 10.9M
+        CPU: 2.598s
+     CGroup: /user.slice/user-1000.slice/user@1000.service/app.slice/printbridge-gmail-worker.service
+             └─118044 /usr/bin/python3 /paneldata/printbridge_gmail/worker_gmail_print.py /paneldata/printbridge_gmail/config/config.json
+
+cze 05 16:13:47 aqaq-m python3[118044]: 2026-06-05 16:13:47,249 INFO cycle start unseen=BRAK dry_run=False
+cze 05 16:13:47 aqaq-m python3[118044]: 2026-06-05 16:13:47,250 INFO cycle finished processed=0
+cze 05 16:16:48 aqaq-m python3[118044]: 2026-06-05 16:16:48,346 INFO cycle start unseen=BRAK dry_run=False
+cze 05 16:16:48 aqaq-m python3[118044]: 2026-06-05 16:16:48,346 INFO cycle finished processed=0
+cze 05 16:19:50 aqaq-m python3[118044]: 2026-06-05 16:19:50,237 INFO cycle start unseen=BRAK dry_run=False
+cze 05 16:19:50 aqaq-m python3[118044]: 2026-06-05 16:19:50,237 INFO cycle finished processed=0
+cze 05 16:22:51 aqaq-m python3[118044]: 2026-06-05 16:22:51,464 INFO cycle start unseen=BRAK dry_run=False
+cze 05 16:22:51 aqaq-m python3[118044]: 2026-06-05 16:22:51,464 INFO cycle finished processed=0
+### pb-drive-agent.service rc=0 dur=0.02s
+● pb-drive-agent.service - PrintBridge Drive Pull Agent
+     Loaded: loaded (/home/aqaq/.config/systemd/user/pb-drive-agent.service; enabled; vendor preset: enabled)
+     Active: active (running) since Thu 2026-06-04 12:30:58 CEST; 1 day 3h ago
+   Main PID: 54424 (python3)
+      Tasks: 1 (limit: 38230)
+     Memory: 69.2M
+        CPU: 19.135s
+     CGroup: /user.slice/user-1000.slice/user@1000.service/app.slice/pb-drive-agent.service
+             └─54424 /usr/bin/python3 /paneldata/drive_agent/drive_agent.py
+
+cze 05 15:44:45 aqaq-m python3[54424]: 2026-06-05 15:44:45 Found tasks: ['OP_TASK_AQAQ_STAGE4_SMOKE_TEST_20260604']
+cze 05 15:49:46 aqaq-m python3[54424]: 2026-06-05 15:49:46 Found tasks: ['OP_TASK_AQAQ_STAGE4_SMOKE_TEST_20260604']
+cze 05 15:54:46 aqaq-m python3[54424]: 2026-06-05 15:54:46 Found tasks: ['OP_TASK_AQAQ_STAGE4_SMOKE_TEST_20260604']
+cze 05 15:59:47 aqaq-m python3[54424]: 2026-06-05 15:59:47 Found tasks: ['OP_TASK_AQAQ_STAGE4_SMOKE_TEST_20260604']
+cze 05 16:04:47 aqaq-m python3[54424]: 2026-06-05 16:04:47 Found tasks: ['OP_TASK_AQAQ_STAGE4_SMOKE_TEST_20260604']
+cze 05 16:09:48 aqaq-m python3[54424]: 2026-06-05 16:09:48 Found tasks: ['OP_TASK_AQAQ_STAGE4_SMOKE_TEST_20260604']
+cze 05 16:14:48 aqaq-m python3[54424]: 2026-06-05 16:14:48 Found tasks: ['OP_TASK_AQAQ_STAGE4_SMOKE_TEST_20260604']
+cze 05 16:19:48 aqaq-m python3[54424]: 2026-06-05 16:19:48 Token near expiry; asking rclone to refresh
+### printbridge-unified-panel-7040.service rc=0 dur=0.02s
+● printbridge-unified-panel-7040.service - PrintBridge Unified Panel 7040
+     Loaded: loaded (/home/aqaq/.config/systemd/user/printbridge-unified-panel-7040.service; enabled; vendor preset: enabled)
+     Active: active (running) since Wed 2026-06-03 19:30:43 CEST; 1 day 20h ago
+   Main PID: 1854 (python3)
+      Tasks: 1 (limit: 38230)
+     Memory: 18.4M
+        CPU: 1min 1.053s
+     CGroup: /user.slice/user-1000.slice/user@1000.service/app.slice/printbridge-unified-panel-7040.service
+             └─1854 /usr/bin/python3 /paneldata/printbridge_unified_7040/app_printbridge_unified_7040.py
+
+cze 04 03:57:59 aqaq-m sudo[25157]: pam_unix(sudo:session): session closed for user root
+cze 04 10:34:32 aqaq-m sudo[42328]:     aqaq : PWD=/paneldata/printbridge_unified_7040 ; USER=root ; COMMAND=/usr/bin/test -s /var/log/cups/page_log
+cze 04 10:34:32 aqaq-m sudo[42328]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+cze 04 10:34:32 aqaq-m sudo[42328]: pam_unix(sudo:session): session closed for user root
+cze 04 10:34:32 aqaq-m sudo[42330]:     aqaq : PWD=/paneldata/printbridge_unified_7040 ; USER=root ; COMMAND=/usr/bin/tail -n 20000 /var/log/cups/page_log
+cze 04 10:34:32 aqaq-m sudo[42330]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+cze 04 10:34:32 aqaq-m sudo[42330]: pam_unix(sudo:session): session closed for user root
+cze 04 10:34:32 aqaq-m sudo[42336]:     aqaq : PWD=/paneldata/printbridge_unified_7040 ; USER=root ; COMMAND=/usr/bin/ls -lah /var/log/cups/page_log
+### panel-18806.service rc=0 dur=0.02s
+● panel-18806.service - Domer Panel 18806 safe clone
+     Loaded: loaded (/home/aqaq/.config/systemd/user/panel-18806.service; enabled; vendor preset: enabled)
+     Active: active (running) since Wed 2026-06-03 19:30:43 CEST; 1 day 20h ago
+   Main PID: 1844 (python3)
+      Tasks: 3 (limit: 38230)
+     Memory: 95.6M
+        CPU: 3min 15.320s
+     CGroup: /user.slice/user-1000.slice/user@1000.service/app.slice/panel-18806.service
+             └─1844 /paneldata/Panels/18806/venv/bin/python3 /paneldata/Panels/18806/app/app_runtime.py
+
+cze 04 22:06:18 aqaq-m python3[1844]: 192.168.1.23 - - [04/Jun/2026 22:06:18] "GET /api/top_processes HTTP/1.1" 200 -
+cze 04 22:06:19 aqaq-m python3[1844]: 192.168.1.23 - - [04/Jun/2026 22:06:19] "GET /api/status HTTP/1.1" 200 -
+cze 04 22:06:33 aqaq-m python3[1844]: 192.168.1.23 - - [04/Jun/2026 22:06:33] "GET /api/top_processes HTTP/1.1" 200 -
+cze 04 22:06:49 aqaq-m python3[1844]: 192.168.1.23 - - [04/Jun/2026 22:06:49] "GET /api/status HTTP/1.1" 200 -
+cze 04 22:07:19 aqaq-m python3[1844]: 192.168.1.23 - - [04/Jun/2026 22:07:19] "GET /api/status HTTP/1.1" 200 -
+cze 04 22:07:33 aqaq-m python3[1844]: 192.168.1.23 - - [04/Jun/2026 22:07:33] "GET /api/top_processes HTTP/1.1" 200 -
+cze 04 22:07:48 aqaq-m python3[1844]: 192.168.1.23 - - [04/Jun/2026 22:07:48] "GET /api/top_processes HTTP/1.1" 200 -
+cze 04 22:07:48 aqaq-m python3[1844]: 192.168.1.23 - - [04/Jun/2026 22:07:48] "GET /socket.io/?EIO=4&transport=websocket&sid=PbaY8Osd1cmHCwdeAAAo HTTP/1.1" 200 -
+### printbridge-telegram-worker.service rc=0 dur=0.02s
+● printbridge-telegram-worker.service - PrintBridge Telegram Print Worker
+     Loaded: loaded (/home/aqaq/.config/systemd/user/printbridge-telegram-worker.service; enabled; vendor preset: enabled)
+     Active: active (running) since Wed 2026-06-03 19:30:43 CEST; 1 day 20h ago
+   Main PID: 1853 (python3)
+      Tasks: 1 (limit: 38230)
+     Memory: 21.0M
+        CPU: 19min 41.441s
+     CGroup: /user.slice/user-1000.slice/user@1000.service/app.slice/printbridge-telegram-worker.service
+             └─1853 /usr/bin/python3 /paneldata/printbridge_telegram/worker_telegram_print.py /paneldata/printbridge_telegram/config/config.json
+
+cze 03 19:30:43 aqaq-m systemd[1183]: Started PrintBridge Telegram Print Worker.
+### printbridge-o2-clean.service rc=0 dur=0.02s
+● printbridge-o2-clean.service - PrintBridge O2 VM Word Mail Watcher
+     Loaded: loaded (/home/aqaq/.config/systemd/user/printbridge-o2-clean.service; enabled; vendor preset: enabled)
+     Active: active (running) since Wed 2026-06-03 19:30:43 CEST; 1 day 20h ago
+   Main PID: 1851 (python3)
+      Tasks: 1 (limit: 38230)
+     Memory: 13.1M
+        CPU: 16.633s
+     CGroup: /user.slice/user-1000.slice/user@1000.service/app.slice/printbridge-o2-clean.service
+             └─1851 /usr/bin/python3 /paneldata/printbridge_o2_clean/bin/printbridge_o2_vmword.py /paneldata/printbridge_o2_clean/config/config.json service
+
+cze 05 16:23:31 aqaq-m python3[1851]: 2026-06-05 16:23:31,283 INFO uid ignored by local state uid=4
+cze 05 16:23:31 aqaq-m python3[1851]: 2026-06-05 16:23:31,283 INFO uid ignored by local state uid=10
+cze 05 16:23:31 aqaq-m python3[1851]: 2026-06-05 16:23:31,283 INFO uid ignored by local state uid=11
+cze 05 16:23:31 aqaq-m python3[1851]: 2026-06-05 16:23:31,284 INFO cycle once finished processed=0
+cze 05 16:26:31 aqaq-m python3[1851]: 2026-06-05 16:26:31,605 INFO cycle start: unseen=1,4,10,11 dry_run=False no_mark=False max_jobs=10 mode=VMWORD
+cze 05 16:26:31 aqaq-m python3[1851]: 2026-06-05 16:26:31,605 INFO uid ignored by local state uid=1
+cze 05 16:26:31 aqaq-m python3[1851]: 2026-06-05 16:26:31,605 INFO uid ignored by local state uid=4
+cze 05 16:26:31 aqaq-m python3[1851]: 2026-06-05 16:26:31,605 INFO uid ignored by local state uid=10
+
+--- local http checks ---
+7040: HTTP 200 OK
+7140: HTTP 200 OK
+18806: HTTP 200 OK
+
+--- cups read-only ---
+$ lpstat -r  rc=0 dur=0.01s
+scheduler is running
+$ lpstat -p  rc=0 dur=0.33s
+printer DCP135C is idle.  enabled since śro, 3 cze 2026, 14:11:56
+printer DCP150C is idle.  enabled since pon, 1 cze 2026, 21:33:35
+printer DCP165C is idle.  enabled since śro, 3 cze 2026, 12:23:45
+printer DCP353C is idle.  enabled since nie, 31 maj 2026, 11:07:17
+printer MFC250C is idle.  enabled since śro, 3 cze 2026, 14:09:39
+printer MFC295CN is idle.  enabled since śro, 3 cze 2026, 14:57:07
+
+--- agent journal tail ---
+journal rc=0 dur=0.01s
+cze 05 16:18:36 aqaq-m systemd[1183]: Started PrintBridge GitHub Pull Agent STAGE1 SAFE.
+cze 05 16:18:37 aqaq-m python3[135466]: 2026-06-05 16:18:37  pb-github-agent-stage1-safe start repo=Domer1990/printbridge-control2 branch=main host=aqaq-m poll=90
+cze 05 16:18:37 aqaq-m python3[135466]: 2026-06-05 16:18:37  no pending tasks
+cze 05 16:20:07 aqaq-m python3[135466]: 2026-06-05 16:20:07  no pending tasks
+cze 05 16:21:38 aqaq-m python3[135466]: 2026-06-05 16:21:38  no pending tasks
+cze 05 16:23:08 aqaq-m python3[135466]: 2026-06-05 16:23:08  no pending tasks
+cze 05 16:24:38 aqaq-m python3[135466]: 2026-06-05 16:24:38  no pending tasks
+cze 05 16:26:09 aqaq-m python3[135466]: 2026-06-05 16:26:09  no pending tasks
